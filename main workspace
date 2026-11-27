@@ -1,0 +1,169 @@
+
+
+//goes to chatbot screen 
+onEvent("chatbotbutton", "click", function( ) {
+  setScreen("chatbot");
+});
+//goes to game screen
+onEvent("gamebutton", "click", function( ) {
+  setScreen("game");
+});
+//goes to home screen from chat bot
+onEvent("CHATBOThomebutton", "click", function( ) {
+  setScreen("intro");
+});
+//goes to home screen from UNSUSTAINABLE ENDING
+onEvent("homeUNSUSend", "click", function( ) {
+  setScreen("intro");
+});
+//goes to home screen from SUSTAINABLE ENDING
+onEvent("homeSUSend", "click", function( ) {
+  setScreen("intro");
+});
+//----------------------------
+
+
+
+//CHAT BOT GAME
+// question 1 is clicked
+onEvent("question1", "click", function( ) {
+  setText("answerarea", "Shop sustainably by visiting farmers' markets or bulk food stores like Sporuts or Whole Foods. Support local co-ops such as The Dill Pickle co-op or join a CSA for seasonal produce. Try online retailers like Thrive Market or Misfits Market, and bring reusable bags to reduce waste. Choose local, seasonal, and minimally packaged products.");
+});
+// question 2 is clicked
+onEvent("question2", "click", function( ) {
+  setText("answerarea", "To prevent food waste, eat leftovers, plan meals around what's in your fridge, and use versatile ingredients like rice, pasta, or vegetables that can be repurposed. Opt for seasonal and perishable foods first.");
+});
+// question 3 is clicked
+onEvent("question3", "click", function( ) {
+  setText("answerarea", "AI predicts demand, monitors spoilage, and optimizes supply chains to reduce food waste");
+});
+// question 4 is clicked
+onEvent("question4", "click", function( ) {
+  setText("answerarea", "AI improves farming practices by using precision agriculture techniques. For instance, AI-powered tools can analyze soil quality, monitor crop health with drones, and provide recommendations on when to water or apply fertilizers, ensuring resources are used efficiently and crops thrive.");
+});
+// question 5 is clicked
+onEvent("question5", "click", function( ) {
+  setText("answerarea", "Challenges include cost, data reliability, and adoption barriers, requiring global collaboration.");
+});
+// question 6 is clicked
+onEvent("question6", "click", function( ) {
+  setText("answerarea", "AI helps improve food production by automating quality checks, ensuring food safety, and optimizing production lines. This reduces waste, ensures onsistency, and makes the production process more sustainable.");
+});
+//question 7 is clicked 
+onEvent("question7", "click", function( ) {
+  setText("answerarea", "Absolutely! AI can create personalized meal plans based on dietary needs, health goals, and food preferences, helping individuals buy only what they need and preventing over-purchasing.");
+});
+
+
+
+var result1 = 0;
+
+//CYOA GAME CHANGE SCREENS
+//start button
+onEvent("button1", "click", function( ) {
+  setScreen("screen1");
+
+});
+// screen1toscreen2
+onEvent("screen1a", "click", function( ) {
+  clickedoptionscreen1();
+  result1 = result1 + 1;
+});
+//screen1toscreen2
+onEvent("screen1b", "click", function( ) {
+  clickedoptionscreen1();
+});
+//screen1toscreen2
+onEvent("screen1c", "click", function( ) {
+  clickedoptionscreen1();
+});
+//screen2toscreen3
+onEvent("screen2a", "click", function( ) {
+  clickedoptionscreen2();
+});
+//screen2toscreen3 
+onEvent("screen2b", "click", function( ) {
+  clickedoptionscreen2();
+  result1 = result1 + 1;
+
+});
+//screen3toscreen4
+onEvent("screen3a", "click", function( ) {
+  clickedoptionscreen3();
+      result1 = result1 + 1;
+
+});
+//screen3toscreen4 
+onEvent("screen3b", "click", function( ) {
+  clickedoptionscreen3();
+});
+//screen4 to screen4.5
+onEvent("screen4a", "click", function( ) {
+  clickedoptionscreen4();
+  result1 = result1+1;
+});
+//screen4 to screen4.5
+onEvent("screen4b", "click", function( ) {
+  clickedoptionscreen4();
+});
+//screen4.5toscreen5
+onEvent("screen4.5a", "click", function( ) {
+  clickedoptionscreen4half();
+      result1 = result1 + 1;
+
+});
+//screen4.5toscreen5
+onEvent("screen4.5b", "click", function( ) {
+  clickedoptionscreen4half();
+});
+
+//screen5 to END
+onEvent("screen5a", "click", function( ) {
+ if (result1 > 2) {
+   setScreen("sustainableEnd");
+ } else {
+   setScreen("unsustainableEnd");
+ }
+  
+});
+onEvent("screen5b", "click", function( ) {
+ // clickedoptionscreen4();
+       result1 = result1 + 1;
+ if (result1 > 2) {
+   setScreen("sustainableEnd");
+ } else {
+   setScreen("unsustainableEnd");
+ }
+});
+onEvent("screen5c", "click", function( ) {
+ // clickedoptionscreen4();
+       result1 = result1 + 1;
+ if (result1 > 2) {
+   setScreen("sustainableEnd");
+ } else {
+   setScreen("unsustainableEnd");
+ }
+});
+
+//CYOA GAME SCREEN FUNCTIONS
+
+//screen1 options to screen2
+function clickedoptionscreen1() {
+  setScreen("screen2");
+}
+//screen2 options to screen3
+function clickedoptionscreen2() {
+  setScreen("screen3");
+}
+//screen3 options to screen 4
+function clickedoptionscreen3() {
+  setScreen("screen4");
+}
+//screen4 options to screen4.5 options
+function clickedoptionscreen4() {
+  setScreen("screen4.5");
+}
+//screen4.5 options to screen5
+function clickedoptionscreen4half() {
+  setScreen("screen5");
+}
