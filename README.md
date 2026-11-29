@@ -3,6 +3,8 @@
 # 🔎 Project Overview
 This app helps solve the question of what can I do with my food and be sustainable? It also incorporates an AI chatbot so users can be informed on how technologies, such as AI, helps with the food industry and sustainability. To keep users engaged, a "Choose Your Own Path" is also included to determine if you have been sustainable with your food. 
 
+Technologies used: JavaScript on Code.Org's App Lab
+
 # 🛠️ Building Process
 This was a joint idea for a Girls Who Code Club Challenge. My group chose to find ways AI and food can interact to become sustainable. We decided to include an educational and game component. 
 
