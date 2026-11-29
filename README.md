@@ -1,4 +1,6 @@
 # 🥗 AI + Food Sustainability App
+<img width="343" height="302" alt="foodsustainbanner" src="https://github.com/user-attachments/assets/986b2692-55b6-4aa8-83c0-e1d7f815d156" />
+
 
 # 🔎 Project Overview
 This app helps solve the question of what can I do with my food and be sustainable? It also incorporates an AI chatbot so users can be informed on how technologies, such as AI, helps with the food industry and sustainability. To keep users engaged, a "Choose Your Own Path" is also included to determine if you have been sustainable with your food. 
