@@ -16,7 +16,7 @@ The main challenge was in the chatbot. How we would include premade questions re
 # ✅ Results
 Our final app included both chatbot and game. 
 
-The chatbot questions were agreed together by the the group to be put into the app. The answers were researched, so the AI would output accurate answers. The game included visuals related to food, and we coded all the different outcomes for the choices a user will make in the game.
+The chatbot questions were decided together by the group to be put into the app. The answers were researched, so the AI would output accurate answers. The game included visuals related to food, and we coded all the different outcomes for the choices a user will make in the game.
 
 Overall, the app was both fun and educational. We entered the app into the Girls Who Code Sustainability Challenge. We learned a lot from this app especially how food and AI can create sustainable lives. 
 
